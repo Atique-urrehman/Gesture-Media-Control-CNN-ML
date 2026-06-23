@@ -1,0 +1,6 @@
+tensorflow>=2.15.0
+opencv-python
+mediapipe
+numpy
+matplotlib
+pyautogui
